@@ -5,32 +5,34 @@ import lombok.*;
 import lombok.experimental.FieldDefaults;
 
 @Entity
-@Table(name = "cities")
+@Table(name = "products")
 @AllArgsConstructor
 @NoArgsConstructor
 @Getter
 @Setter
 @ToString
 @FieldDefaults(level = AccessLevel.PRIVATE)
-public class City {
+public class Product {
     @Id
     @GeneratedValue(
             strategy = GenerationType.SEQUENCE,
-            generator = "city"
+            generator = "product"
     )
     @SequenceGenerator(
             name = "product_gen",
-            sequenceName = "city",
+            sequenceName = "product",
             allocationSize = 1
     )
-     Long id;
-     String name;
-     String country;
-     int population;
+    Long id;
+    String name;
+    int duration;
+    double price;
+    String category;
 
-    public City(String country,  String name, int population) {
-        this.country = country;
+    public Product(String category, int duration, String name, double price) {
+        this.category = category;
+        this.duration = duration;
         this.name = name;
-        this.population = population;
+        this.price = price;
     }
 }

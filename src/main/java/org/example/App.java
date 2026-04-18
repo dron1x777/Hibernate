@@ -1,8 +1,8 @@
 package org.example;
 
-import org.example.entity.City;
-import org.example.service.CityService;
-import org.example.service.Impl.CityServiceImpl;
+import org.example.entity.Product;
+import org.example.service.ProductService;
+import org.example.service.Impl.ProductServiceImpl;
 
 /**
  * Hello world!
@@ -11,15 +11,8 @@ import org.example.service.Impl.CityServiceImpl;
 public class App 
 {
     public static void main( String[] args ) {
-        CityService cityService = new CityServiceImpl();
+        ProductService productService = new ProductServiceImpl();
 
-//        System.out.println(cityService.findById(52L));
-//        cityService.deleteCity(152L);
-//        cityService.updateCity(102L, new City("America", "American", 350000000));
-//        System.out.println(cityService.findAll());
-//        System.out.println(cityService.findByCountry("Kyrgyzstan"));
-//        System.out.println(cityService.findByPopulationGreaterThan(100000000));
-//        System.out.println(cityService.findByNameContains("K"));
 
     }
 }

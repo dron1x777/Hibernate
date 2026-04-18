@@ -1,7 +1,7 @@
 package org.example.config;
 
 import jakarta.persistence.EntityManager;
-import org.example.entity.City;
+import org.example.entity.Product;
 import org.hibernate.cfg.Configuration;
 import org.hibernate.cfg.Environment;
 
@@ -20,7 +20,7 @@ public class HibernateConfig {
 
         Configuration configuration = new Configuration();
         configuration.addProperties(properties);
-        configuration.addAnnotatedClass(City.class);
+        configuration.addAnnotatedClass(Product.class);
         return configuration.buildSessionFactory().createEntityManager();
     }
 
